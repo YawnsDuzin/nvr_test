@@ -1,0 +1,45 @@
+{
+  "cameras": [
+    {
+      "enabled": false,
+      "rtsp_url": "rtsp://admin:trolleycam1~@192.168.0.131:554/Streaming/Channels/102",
+      "rtsp_url1": "rtsp://admin:smartitlog1~@192.168.0.115:554/Streaming/Channels/102",
+      "rtsp_url2": "rtsp://admin:trolleycam1~@192.168.0.131:554/Streaming/Channels/102",
+      "name": "Camera 1",
+      "recording": false
+    },
+    {
+      "enabled": false,
+      "rtsp_url": "rtsp://admin:trolleycam1~@192.168.0.131:554/Streaming/Channels/102",
+      "name": "Camera 2",
+      "recording": false
+    },
+    {
+      "enabled": false,
+      "rtsp_url": "rtsp://admin:trolleycam1~@192.168.0.131:554/Streaming/Channels/102",
+      "name": "Camera 3",
+      "recording": false
+    },
+    {
+      "enabled": false,
+      "rtsp_url": "rtsp://admin:trolleycam1~@192.168.0.131:554/Streaming/Channels/102",
+      "name": "Camera 4",
+      "recording": false
+    }
+  ],
+  "video_save_path": "./recordings",
+  "video_segment_minutes": 10,
+  "buffer_size": 1024,
+  "reconnect_interval": 5,
+  "max_reconnect_attempts": 10,
+  "fps_limit": 30,
+  "resolution": "1920x1080",
+  "codec": "h264",
+  "bitrate": 2000,
+  "gstreamer_pipeline_type": "hardware",
+  "recording_format": "mp4",
+  "motion_detection": false,
+  "motion_sensitivity": 50,
+  "pre_record_seconds": 5,
+  "post_record_seconds": 10
+}

@@ -1,0 +1,10 @@
+# GStreamer Test Application Requirements
+
+# PyQt5 for GUI
+PyQt5>=5.15.0
+
+# PyGObject for GStreamer Python bindings
+PyGObject>=3.40.0
+
+# Additional dependencies for Windows development
+# Note: GStreamer must be installed separately on Windows

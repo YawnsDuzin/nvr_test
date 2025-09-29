@@ -1,0 +1,15 @@
+# NVR System Requirements for Windows
+
+# Core dependencies
+PyQt5>=5.15.0
+opencv-python>=4.5.0
+numpy>=1.19.0
+psutil>=5.8.0
+
+# Optional for enhanced features
+Pillow>=8.0.0  # Image processing
+python-dateutil>=2.8.0  # Date handling
+
+# Note: GStreamer (PyGObject) is not included for Windows
+# Use nvr_opencv.py on Windows development environment
+# GStreamer version is recommended only for Raspberry Pi production
